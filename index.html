@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flower Shop</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Flowers by Vika</h1>
+    <p>Красивые букеты для любого праздника</p>
+
+    <nav>
+      <a href="#catalog">Каталог</a>
+      <a href="#cart">Корзина</a>
+      <a href="#promo">Акции</a>
+      <a href="#order">Заказ</a>
+    </nav>
+  </header>
+
+  <!-- Каталог -->
+  <section id="catalog">
+    <h2>Каталог букетов</h2>
+
+    <div class="products">
+
+      <div class="card">
+        <img src="img3.webp">
+        <div class="card-content">
+          <h3>Розы</h3>
+          <p>Нежные розы</p>
+          <div class="price">5499 ₽</div>
+
+          <button onclick="addToCart('Розовый букет', 2500)">
+            В корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img2.webp">
+        <div class="card-content">
+          <h3>Тюльпаны</h3>
+          <p>Яркие и свежие цветы</p>
+          <div class="price">4599 ₽</div>
+
+          <button onclick="addToCart('Весенние тюльпаны', 1800)">
+            В корзину
+          </button>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img1.webp">
+        <div class="card-content">
+          <h3>Пионы</h3>
+          <p>Роскошные пионы</p>
+          <div class="price">9499 ₽</div>
+
+          <button onclick="addToCart('Корзина цветов', 4200)">
+            В корзину
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Корзина -->
+  <section id="cart">
+    <h2>Корзина 🛒</h2>
+
+    <div class="cart">
+      <div id="cart-items"></div>
+
+      <hr>
+
+      <h3>Итого: <span id="total">0</span> ₽</h3>
+    </div>
+  </section>
+
+  <!-- Акции -->
+  <section id="promo">
+    <h2>Акции</h2>
+
+    <div class="promo">
+      <h3>Скидка 15% на первый заказ</h3>
+      <p>Используйте промокод FLOWER15</p>
+    </div>
+
+    <div class="promo">
+      <h3>Бесплатная доставка</h3>
+      <p>При заказе от 5000 ₽</p>
+    </div>
+  </section>
+
+  <!-- Заказ -->
+  <section id="order">
+    <h2>Оформление заказа</h2>
+
+    <form id="orderForm">
+      <input type="text" placeholder="Ваше имя" required>
+
+      <input type="tel" placeholder="Телефон" required>
+
+      <textarea placeholder="Адрес доставки"></textarea>
+
+      <button type="submit">
+        Оформить заказ
+      </button>
+
+      <div class="success" id="successMessage"></div>
+    </form>
+  </section>
+
+  <footer>
+    <p>Flowers by Vika</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
